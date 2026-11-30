@@ -35,7 +35,7 @@
 
 ## <a id="demo"></a> 📷 Demo
 
-- [https://xkintaro.github.io/aether-js-documentation/](https://xkintaro.github.io/aether-js-documentation/)
+- [https://xkintaro.github.io/aether-js-documentation/en/documentation.html](https://xkintaro.github.io/aether-js-documentation/en/documentation.html)
 
 ## <a id="about"></a> 📋 About
 
@@ -110,7 +110,7 @@ The library only manages the state and leaves the styling completely to you, so 
    </div>
    ```
 
-See the [documentation](https://xkintaro.github.io/aether-js-documentation/) for all attributes and components.
+See the [documentation](https://xkintaro.github.io/aether-js-documentation/en/documentation.html) for all attributes and components.
 
 ## <a id="license"></a> 📄 License
 

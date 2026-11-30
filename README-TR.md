@@ -35,7 +35,7 @@
 
 ## <a id="demo"></a> 📷 Demo
 
-- [https://xkintaro.github.io/aether-js-documentation/](https://xkintaro.github.io/aether-js-documentation/)
+- [https://xkintaro.github.io/aether-js-documentation/en/documentation.html](https://xkintaro.github.io/aether-js-documentation/en/documentation.html)
 
 ## <a id="about"></a> 📋 Hakkında
 
@@ -110,7 +110,7 @@ Kütüphane yalnızca durumu yönetir ve stili tamamen size bırakır, bu yüzde
    </div>
    ```
 
-Tüm nitelikler ve bileşenler için [dokümantasyona](https://xkintaro.github.io/aether-js-documentation/) göz atın.
+Tüm nitelikler ve bileşenler için [dokümantasyona](https://xkintaro.github.io/aether-js-documentation/en/documentation.html) göz atın.
 
 ## <a id="license"></a> 📄 Lisans
 
