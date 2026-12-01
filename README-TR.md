@@ -58,7 +58,7 @@ Kütüphane yalnızca durumu yönetir ve stili tamamen size bırakır, bu yüzde
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`JavaScript`
+- `JavaScript`: modal, kaydırma kilidi ve odak tuzağı gibi nitelik tabanlı etkileşimler
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -119,5 +119,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

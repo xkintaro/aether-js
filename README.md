@@ -58,7 +58,7 @@ The library only manages the state and leaves the styling completely to you, so 
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`JavaScript`
+- `JavaScript`: attribute based interactions such as modals, scroll lock and focus trap
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -119,5 +119,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
